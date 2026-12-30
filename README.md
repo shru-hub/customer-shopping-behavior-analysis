@@ -64,10 +64,15 @@ Technical Architecture & Workflow
 • Built executive KPI cards (3.9K customers, $59.76 average purchase amount, 3.75 average review rating), a subscription status donut chart (27% Yes vs. 73% No rounded), and category/age-group revenue and sales breakdowns.
 • Added interactive slicers for Subscription Status, Gender, Category, and Shipping Type.
 
-Repository Structure
+ Repository Structure
 
-Show Code
-Download diagram SVG
+- `customer_shopping_behavior_analysis.ipynb` — Python audit, cleaning, feature engineering, and PostgreSQL load
+- `customer_behavior_queries.sql` — PostgreSQL queries verifying all business KPIs
+- `customer_behavior_dashboard.pbix` — Interactive Power BI report file
+- `dashboard_preview.png` — Preview snapshot of the Power BI dashboard
+- `shopping_trends.csv` — Source dataset (3,900 purchase records, 18 columns)
+- `README.md` — Project documentation, insights, and reproduction guide
+
 
 How to Reproduce Locally
 
