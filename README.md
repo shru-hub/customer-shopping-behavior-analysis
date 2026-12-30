@@ -1,10 +1,10 @@
-Retail Shopping Insights: Revenue, Customer Loyalty & Shipping Analytics
+Customer Shopping Behavior Analysis: Revenue, Loyalty & Shipping Insights
 
-An end-to-end retail analytics case study transforming 3,900 raw customer purchase records ($233,081 in total revenue) into a cleaned analytical database and interactive executive dashboard using Python (Pandas, NumPy), PostgreSQL, and Power BI.
+An end-to-end customer analytics case study transforming 3,900 raw customer purchase records ($233,081 in total revenue) into a cleaned analytical database and interactive executive dashboard using Python (Pandas, NumPy), PostgreSQL, and Power BI.
 
 Business Problem & Objectives
 
-Retail teams often track total sales without knowing which customer tiers, shipping speeds, or product categories actually drive repeat revenue. This project answers five core business questions:
+Teams often track total sales without knowing which customer tiers, shipping speeds, or product categories actually drive repeat revenue. This project answers five core business questions:
 1. Revenue Distribution: How does total purchase revenue split across customer demographics (gender, age_group) and product categories?
 2. Shipping Tier Value: Do customers who choose Express Shipping spend more per order than those using Standard Shipping?
 3. Product Quality Signals: Which specific items earn the highest customer satisfaction based on average review_rating?
@@ -86,4 +86,6 @@ Use code with caution.
 4. Run the notebook:
 Open customer_shopping_behavior_analysis.ipynb, confirm shopping_trends.csv is in the same folder, and run all cells to clean the data and populate the customer table.
 5. Verify SQL metrics & refresh Power BI:
-Execute customer_behavior_queries.sql inside pgAdmin 4 Query Tool, then open customer_behavior_dashboard.pbix in Power BI Desktop and click
+Execute customer_behavior_queries.sql inside pgAdmin 4 Query Tool, then open customer_behavior_dashboard.pbix in Power BI Desktop and click Refresh.
+
+
